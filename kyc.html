@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KYC Upload</title>
+</head>
+
+<body>
+
+<h2>📄 KYC Verification</h2>
+
+<p>Upload Aadhaar / PAN / Driving License</p>
+
+<form method="POST" enctype="multipart/form-data">
+    <input type="file" name="document" accept="image/*,application/pdf" required>
+    <button type="submit">Upload KYC</button>
+</form>
+
+<p>{{ msg }}</p>
+
+</body>
+</html>

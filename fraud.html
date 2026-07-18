@@ -1,0 +1,17 @@
+<h2>Fraud Detection</h2>
+
+<form method="POST">
+
+<input name="amount" placeholder="Amount">
+<input name="attempts" placeholder="Attempts">
+<input name="location" placeholder="Location">
+
+<button type="submit">Check</button>
+
+</form>
+
+{% if result %}
+<p><b>{{ result }}</b></p>
+{% endif %}
+
+<a href="/dashboard">Back</a>

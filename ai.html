@@ -1,0 +1,24 @@
+<h2>AI Advisor</h2>
+
+<form method="POST">
+
+<button name="question" value="save">Save Tips</button>
+<button name="question" value="loan">Loan Tips</button>
+<button name="question" value="budget">Budget Tips</button>
+<button name="question" value="invest">Investment Tips</button>
+
+<br><br>
+
+<input name="income" placeholder="Income">
+<input name="expense" placeholder="Expense">
+<input name="age" placeholder="Age">
+
+<button type="submit">Submit</button>
+
+</form>
+
+{% if response %}
+<p><b>Response:</b> {{ response }}</p>
+{% endif %}
+
+<a href="/dashboard">Back</a>
